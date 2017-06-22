@@ -1,0 +1,1 @@
+The contribution terms for the repository also apply to the wiki, it's content is licensed under the GPL, version 3, or (at your option) any later version.
