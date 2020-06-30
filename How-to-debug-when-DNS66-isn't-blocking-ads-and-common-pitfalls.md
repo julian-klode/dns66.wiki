@@ -21,4 +21,4 @@ Set it to `Off` (you can also try `Automatic` in case it's still not working).
 ## Nothing helped
 
 In that case [consider searching for a similar issue (even in the closed ones!)](https://github.com/julian-klode/dns66/issues?q=). Try similar phrases as well.
-Consider open a new issue if you didn't find anything helpful. Don't forget to add a DNS66 log file (in DNS66: touch the three dots and `Logcat`)!
+Consider [opening a new issue](https://github.com/julian-klode/dns66/issues/new) if you didn't find anything helpful. Don't forget to add a DNS66 log file (in DNS66: touch the three dots and `Logcat`)!
