@@ -1,0 +1,20 @@
+## How to test
+
+Go to "`Hosts`" tap on the "`+`", select Action "`Deny`" and add "`www.example.org`", Confirm, type the refresh button.
+Now check whether you can still enter "`www.example.org`" in your browser.
+
+Or visit [ads-blocker.com/testing](https://ads-blocker.com/testing/#ad-blocker-test-steps) and check whether you're seeing ads (if you're sure that your activated ad lists should block them).
+
+## Does it only happen in Google Chrome?
+
+Open `chrome://flags` in Chrome and disable `Async DNS resolver` & `Secure DNS lookups`.
+
+## Does it only happen on WiFi but works on cellular connection?
+
+Help fixing [this issue by providing information on issue 239](https://github.com/julian-klode/dns66/issues/239).
+
+## I have Android 10 or newer
+
+Go to `Settings` > `Network & Internet` > `Advanced` > `Private DNS`
+
+Try different settings here (i.e. `Automatic` or `Off`)
