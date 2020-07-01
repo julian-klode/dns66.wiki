@@ -17,7 +17,7 @@ Help fixing [this issue by providing information on issue 239](https://github.co
 ## I have Android 10 or newer
 
 Go to `Settings` > `Network & Internet` > `Advanced` > `Private DNS`
-Set it to `Off` (you can also try `Automatic` in case it's still not working).
+Set it to `Off`. You can also try `Automatic` in case it's still not working but usually [users had problems when `Private DNS` was _not_ set to `Off`](https://github.com/julian-klode/dns66/issues/383).
 
 # Nothing helped
 
