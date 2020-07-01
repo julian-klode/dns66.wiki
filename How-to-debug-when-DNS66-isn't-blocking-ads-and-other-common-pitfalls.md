@@ -1,3 +1,4 @@
+# DNS66 isn't blocking any ads
 ## How to test
 
 Go to "`Hosts`" tap on the "`+`", select Action "`Deny`" and add "`www.example.org`", Confirm, type the refresh button.
@@ -18,7 +19,7 @@ Help fixing [this issue by providing information on issue 239](https://github.co
 Go to `Settings` > `Network & Internet` > `Advanced` > `Private DNS`
 Set it to `Off` (you can also try `Automatic` in case it's still not working).
 
-## Nothing helped
+# Nothing helped
 
 In that case [consider searching for a similar issue (even in the closed ones!)](https://github.com/julian-klode/dns66/issues?q=). Try similar phrases as well.
 Consider [opening a new issue](https://github.com/julian-klode/dns66/issues/new) if you didn't find anything helpful. Don't forget to add a DNS66 log file (in DNS66: touch the three dots and `Logcat`)!
